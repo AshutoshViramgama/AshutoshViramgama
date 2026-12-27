@@ -18,6 +18,7 @@ I am a **Computer & Mechanical Engineer** on a mission to bridge the gap between
 
 <p align="center">
 <a href="https://ashutoshviramgama.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" width="150" alt="Website"></picture></a>
+<a href="https://ashutoshviramgama.com/resume/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img src="assets/link-resume-light.svg" width="150" alt="Resume"></picture></a>
 <a href="https://linkedin.com/in/ashutoshviramgama/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="150" alt="LinkedIn"></picture></a>
 <a href="https://www.youtube.com/channel/UCCXK8oXSIfzslq3BUiHgUng"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-youtube-dark.svg"><img src="assets/link-youtube-light.svg" width="150" alt="YouTube"></picture></a>
 <a href="https://x.com/AshutoshViramg1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-x-dark.svg"><img src="assets/link-x-light.svg" width="150" alt="X (Twitter)"></picture></a>
