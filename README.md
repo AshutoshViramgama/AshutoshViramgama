@@ -1,6 +1,6 @@
 <!-- Built by build.py. Edit that, not this file. -->
 
-<a href="https://ashutoshviramgama.com/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Sheet 1 of a drawing set. Ashutosh Viramgama, computer and mechanical engineer, full-stack developer and writer in Pune, India. Software, engineered like a machine. Never Give Up! With a portrait photo and the AV logo."></picture></a>
+<a href="https://ashutoshviramgama.com/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Sheet 1 of a drawing set. Ashutosh Viramgama, computer and mechanical engineer, full-stack developer and writer in Pune, India. Software, engineered like a machine. Never Give Up! With a painted portrait and the AV logo."></picture></a>
 
 I am a **Computer & Mechanical Engineer** on a mission to bridge the gap between the two, and to fuse the principles of computer science and mechanical engineering to drive innovation. I write about coding, gaming, psychology and new technology at [ashutoshviramgama.com](https://ashutoshviramgama.com/).
 
