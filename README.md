@@ -12,7 +12,7 @@ I am a **Computer & Mechanical Engineer** on a mission to bridge the gap between
 <a href="https://github.com/AshutoshViramgama/panda-ui-docs"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/part-panda-ui-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/part-panda-ui-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/part-panda-ui-dark.svg"><img src="assets/part-panda-ui-light.svg" width="100%" alt="panda-ui-docs: React component library and documentation site, built with Vite and Panda CSS. TypeScript."></picture></a>
 <a href="https://github.com/AshutoshViramgama/Expo-WebView-Starter"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/part-expo-webview-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/part-expo-webview-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/part-expo-webview-dark.svg"><img src="assets/part-expo-webview-light.svg" width="100%" alt="Expo-WebView-Starter: Expo and React Native template that wraps a URL in a native mobile app. TypeScript."></picture></a>
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/revisions-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/revisions-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/revisions-dark.svg"><img src="assets/revisions-light.svg" width="100%" alt="Sheet 4: revision history. 2013 - 2016: Diploma in Mechanical Engineering, Institute of Diploma Studies, Nirma University. 2016 - 2020: B.E. in Computer Engineering, Ahmedabad Institute of Technology. 2019: Hackathons, Runner-up at Essteem; 11th of 70 teams at JU. 2019 - 2021: Full-Stack Developer, Cosaia, then Vmukti. 2021 - 2022: Associate System Engineer, IBM. 2022 - 2025: Senior Software Engineer, NCSI. Nov 2025 - now: Senior Engineer, Iris Software."></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/revisions-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/revisions-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/revisions-dark.svg"><img src="assets/revisions-light.svg" width="100%" alt="Sheet 4: revision history. 2013 - 2016: Diploma in Mechanical Engineering, Institute of Diploma Studies, Nirma University. 2016 - 2020: B.E. in Computer Engineering, Ahmedabad Institute of Technology. 2019: Hackathons, Finalist at Essteem; 11th of 70 teams at JU. 2019 - 2021: Full-Stack Developer, Cosaia, then Vmukti. 2021 - 2022: Associate System Engineer, IBM. 2022 - 2025: Senior Software Engineer, NCSI. Nov 2025 - now: Senior Engineer, Iris Software."></picture>
 
 ### Connect
 
@@ -46,7 +46,7 @@ I am a **Computer & Mechanical Engineer** on a mission to bridge the gap between
 
 - 2013 - 2016: Diploma in Mechanical Engineering, Institute of Diploma Studies, Nirma University
 - 2016 - 2020: B.E. in Computer Engineering, Ahmedabad Institute of Technology
-- 2019: Hackathons, Runner-up at Essteem; 11th of 70 teams at JU
+- 2019: Hackathons, Finalist at Essteem; 11th of 70 teams at JU
 - 2019 - 2021: Full-Stack Developer, Cosaia, then Vmukti
 - 2021 - 2022: Associate System Engineer, IBM
 - 2022 - 2025: Senior Software Engineer, NCSI
